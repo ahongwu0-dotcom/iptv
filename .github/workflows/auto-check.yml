@@ -1,0 +1,31 @@
+name: Auto Check M3U8
+
+on:
+  schedule:
+    - cron: '0 22 * * *'
+  push:
+    paths:
+      - 'source.m3u'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run M3U8 Checker
+        run: python check.py
+      - name: Commit and push updated lists
+        run: |
+          git config user.name "AutoBot"
+          git config user.email "autobot@localhost"
+          git add live.m3u live.txt
+          git diff --staged --quiet || git commit -m "Auto update valid M3U8 channels"
+          git push
