@@ -1,0 +1,12 @@
+广东城市之声,https://satellitepull.cnr.cn/live/wxgdcszs/playlist.m3u8
+广东股市广播,https://satellitepull.cnr.cn/live/wxgdgsgb/playlist.m3u8
+广东南粤之声,https://satellitepull.cnr.cn/live/wxnyzs/playlist.m3u8
+广东文体广播,https://satellitepull.cnr.cn/live/wxgdwtgb/playlist.m3u8
+广东新闻广播,https://satellitepull.cnr.cn/live/wxgdxwgb/playlist.m3u8
+广东音乐之声,https://satellitepull.cnr.cn/live/wxgdyyzs/playlist.m3u8
+南方生活广播,https://satellitepull.cnr.cn/live/wxgdnfshgb/playlist.m3u8
+深圳飞扬971,https://satellitepull.cnr.cn/live/wxszfy971/playlist.m3u8
+深圳交通频率,https://satellitepull.cnr.cn/live/wxszjjpl/playlist.m3u8
+深圳私家车,https://satellitepull.cnr.cn/live/wxszsjcgb/playlist.m3u8
+羊城交通广播,https://satellitepull.cnr.cn/live/wxgdycjtt/playlist.m3u8
+珠江经济台,https://satellitepull.cnr.cn/live/wxgdzjjjt/playlist.m3u8
